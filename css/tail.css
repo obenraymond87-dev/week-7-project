@@ -1,0 +1,89 @@
+@media (max-width:680px) {
+.tolu{
+flex-direction: column;
+}
+.sec-last{
+flex-direction: column;
+}
+}
+@media(min-width:680px){
+body{
+margin: 20px;
+}
+}
+.section-1{
+display: flex;
+}
+.button-1{
+background-color: orange;
+padding: 10px 10px;
+border-radius: 10px;
+font-size: 20px;
+justify-self: center;
+align-self: center;
+display: block;
+margin: 20px;
+
+}
+.relative{
+flex: 1;
+background-color: orange;
+position: relative;
+border-radius: 7px;
+}
+.big{
+flex: 1;
+}
+.luck{
+position: absolute;
+background-color: white;
+border-radius: 7px;
+top: 400px;
+left:20px;
+}
+.container-1{
+float: right;
+box-sizing:border-box;
+}
+.section-2{
+display: flex;
+}
+.abeg{
+flex: 1;
+justify-content: center;
+align-items: center;
+
+}
+.aeya{
+flex: 1;
+}
+.tolu{
+display: flex;
+gap: 10px;
+box-sizing: border-box;
+
+}
+.main-1{
+display: flex;
+gap: 10px;
+}
+.nawao{
+display: flex;
+background-color: orange;
+}
+.wf{
+flex: 1;
+}
+.ray{
+flex: 1;
+}
+.b-1{
+margin: 7px;
+background-color: white;
+}
+.sec-last{
+display: flex;
+gap: 7px;
+box-sizing: border-box;
+}
+
